@@ -53,7 +53,10 @@ linkedin_Profile.pdf
 *.jpeg
 *.png
 !cover_letters/OpenFonts/fonts/**
-!web/docs/screenshots/**
+!web/docs/screenshots/web-home.png
+!web/docs/screenshots/web-login.png
+!web/docs/screenshots/web-settings.png
+!web/docs/screenshots/web-apply.png
 
 # OS files
 .DS_Store
