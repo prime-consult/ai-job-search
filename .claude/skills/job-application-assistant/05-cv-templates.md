@@ -70,7 +70,7 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={William Hein - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -80,16 +80,16 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{William}{Hein}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
+\address{Aarhus, Denmark}{}{}
+\phone[mobile]{+45 22 55 75 16}
+\email{william@heitech.dk}
 % Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
 % One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
 % No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[YOUR_LINKEDIN_URL]}{\nolinkurl{[YOUR_LINKEDIN_URL]}}\\\href{[YOUR_GITHUB_URL]}{\nolinkurl{[YOUR_GITHUB_URL]}}\end{tabular}}
+\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{https://www.linkedin.com/in/hein-william/}{\nolinkurl{https://www.linkedin.com/in/hein-william/}}\\\href{https://github.com/will2022}{\nolinkurl{https://github.com/will2022}}\end{tabular}}
 
 \begin{document}
 \makecvtitle
@@ -151,11 +151,14 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For full-stack / product engineer roles:**
+> Founder and lead developer shipping production software since 2021 across TypeScript, Go, and Python. Designs and delivers SaaS products, real-time data platforms, and multi-agent systems from first commit through containerized deployment—including a 300+ file Next.js client, a Go market-data service across 7+ exchanges, and autonomous agent platforms. Looking for a high-ownership full-stack role where product sense and deep engineering meet.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For backend / platform / AI engineer roles:**
+> Backend- and systems-focused engineer with production Go WebSocket services, multi-agent orchestration (review → code → compile-repair loops in Docker), and high-concurrency ingestion pipelines (BullMQ, PostgreSQL). Combines API/system design with hands-on debugging of race conditions and hot-path defects. Seeking an AI/platform or backend role with real ownership of services that stay up under load.
+
+**For founding engineer / startup roles:**
+> Founder who has repeatedly taken products from blank repo to paying or live users (sales intelligence, ticketing, market data, mobile+web). Comfortable wearing full-stack, DevOps, and product hats in a small team. Looking for a founding or early-engineer seat where ownership, speed, and shipping quality matter more than process theatre.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 

@@ -1,4 +1,4 @@
-%% Example CV - [YOUR_NAME]
+%% Example CV - William Hein
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
@@ -44,7 +44,7 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={William Hein - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -54,16 +54,16 @@
 \usepackage{import}
 
 % personal data
-\name{[First]}{[Last]}
+\name{William}{Hein}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
+\address{Aarhus, Denmark}{}{}
+\phone[mobile]{+45 22 55 75 16}
+\email{william@heitech.dk}
 % Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
 % One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
 % No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[https://linkedin.com/in/your-profile]}{\nolinkurl{[https://linkedin.com/in/your-profile]}}\\\href{[https://github.com/your-username]}{\nolinkurl{[https://github.com/your-username]}}\end{tabular}}
+\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{https://www.linkedin.com/in/hein-william/}{\nolinkurl{https://www.linkedin.com/in/hein-william/}}\\\href{https://github.com/will2022}{\nolinkurl{https://github.com/will2022}}\end{tabular}}
 
 \begin{document}
 
@@ -74,7 +74,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{Founder and lead developer shipping production software since May 2021 across TypeScript, Go, Python, and PHP. Designs SaaS products, multi-agent systems, and real-time data platforms, and owns each release from first commit through containerized deployment---including a 300+ file Next.js client, a Go market-data service across 7+ exchanges, and an autonomous agent platform of 435+ files.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -84,15 +84,15 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Languages}: TypeScript, JavaScript, Python, Go, PHP, Swift
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Frontend}: Next.js, React, Flutter, HTML, CSS
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Data and services}: Node.js, PostgreSQL, MySQL, MSSQL, MongoDB, Redis, Prisma, BullMQ, Firebase
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{Delivery}: Docker, Podman, WireGuard, API design, system design, test automation, team leadership
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Domains}: Algorithmic trading systems, B2B sales intelligence, event ticketing, multi-agent systems
 
 \end{itemize}
 
@@ -105,31 +105,31 @@
 \begin{itemize}
 
 % --- Most Recent Role ---
-\item{\cventry{[YYYY-Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{May 2021--Present}{Founder and Lead Developer}{Heitech.dk}{Aarhus, Denmark}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1 - be specific, use numbers where possible]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-    \item {[Achievement or responsibility 4]}
+    \item Shipped Murph / LockedInSales (Next.js, PostgreSQL): ICP-targeted commenting, reply-intent detection, ReDoS patch
+    \item Architected sentient-evolve multi-agent engine with review $\rightarrow$ code $\rightarrow$ compile-repair loops in Docker
+    \item Built iq-data-server in Go for WebSocket feeds from 7+ exchanges; cleared race, HOL, growth, and upsert defects
+    \item Extended MusicFix (Flutter) and launched Next.js web client (300+ files) with Firebase, Cloud Functions, Stripe
+    \item Engineered BullMQ event-ingestion powering Orpheus ticketing and a public Next.js catalog
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Previous Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{May 2022--Sep 2023}{Technical Supporter}{TrueEnergy}{Remote Denmark}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
+    \item Reproduced EV charging app defects and drove confirmed bugs to shipped fixes over 17 months
+    \item Coached junior staff on diagnostics; shortened time to first response on inquiries
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Earlier Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{Apr 2022--Jul 2023}{Remote Developer}{XSpectar}{Aarhus, Denmark}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
+    \item Built xspectar-nft-daemon (WebSocket on XRP Ledger) for real-time NFT activity
+    \item Matched live transfers to ownership and updated Discord plus internal DB roles on confirm
 \end{itemize}}}
 
 \end{itemize}
@@ -142,14 +142,8 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
-
-\vspace{3pt}
-
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\item{\cventry{Completed Jul 2024}{Higher Technical Examination (HTX)}{Tekniske Gymnasium}{Vejle, Denmark}{}{\vspace{1pt}
+Communication/IT A and Programming B. Depth primarily from multi-year self-directed product work alongside coursework.
 }}
 
 \end{itemize}
@@ -161,27 +155,18 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item {[Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).}
+\item Danish (native or bilingual), English (full professional).
 \end{itemize}
 
 % ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item {[Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
+%     HONORS AND AWARDS
 % ============================================================
 
 \section{Honors and Awards}
 \vspace{1pt}
 \begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item{\textbf{Cybermesterskaberne} -- national cyber championships (competitor).}
+\item{\textbf{Odoo hiring challenge} -- solved 11-stage full-stack challenge in under 1 hour.}
 \end{itemize}
 
 % ============================================================

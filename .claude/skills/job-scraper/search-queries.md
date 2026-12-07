@@ -13,10 +13,10 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 ## Search Sites
 
 Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by the community `linkedin-search` CLI once installed
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+- **jobindex.dk** - Denmark's largest general job board
+- **linkedin.com/jobs** - LinkedIn job listings (filter: remote / Denmark / EU / global); also covered by the community `linkedin-search` CLI once installed
+- **thelocal.dk / Work in Denmark** - English-language Denmark/EU roles (optional)
+- **Wellfound / RemoteOK / We Work Remotely** - remote startup and global remote boards (optional)
 
 Secondary (company career pages via Google):
 - Direct Google searches with `site:` filters for known target companies
@@ -29,91 +29,115 @@ Each priority has two kinds of block. **Plain terms** blocks are what the portal
 
 **Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: Full-stack / product engineering
 
 These match your strongest and most desired career direction.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_PRIMARY_JOB_TITLE_1]
-[YOUR_PRIMARY_JOB_TITLE_2]
-[YOUR_KEY_SKILL]
+Full-Stack Engineer
+Full-Stack Developer
+Software Engineer
+Product Engineer
+Founding Engineer
+Next.js
+TypeScript
+Fuldstak udvikler
+Softwareudvikler
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
+site:jobindex.dk "Full-Stack" Aarhus OR remote
+site:jobindex.dk "Softwareudvikler" Aarhus OR Danmark
+site:jobindex.dk "Fuldstak" OR "fullstack"
+site:linkedin.com/jobs "Full-Stack Engineer" remote Denmark OR Europe
+site:linkedin.com/jobs "Founding Engineer" remote
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
+### Priority 2: Backend / real-time / platform
 
-These match your domain expertise.
+These match your domain expertise in Go services, ingestion, and APIs.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_DOMAIN_KEYWORD_1]
-[YOUR_DOMAIN_KEYWORD_2]
+Backend Engineer
+Backend Developer
+Platform Engineer
+Go Developer
+Node.js Developer
+API Engineer
+Backend udvikler
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:jobindex.dk Backend udvikler Go OR Node
+site:jobindex.dk "Platform Engineer" OR "Backend Engineer"
+site:linkedin.com/jobs "Backend Engineer" Go remote
+site:linkedin.com/jobs "Platform Engineer" TypeScript OR Go remote
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 3: Frontend / AI agent engineering
 
 Adjacent roles you could pivot into.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_ADJACENT_TITLE_1]
-[YOUR_ADJACENT_TITLE_2]
+Frontend Engineer
+Frontend Developer
+React Developer
+AI Engineer
+AI Platform Engineer
+Multi-agent
+Frontend udvikler
+AI-udvikler
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:jobindex.dk "Frontend" React OR Next.js
+site:jobindex.dk "AI Engineer" OR "AI-udvikler"
+site:linkedin.com/jobs "AI Engineer" agents remote
+site:linkedin.com/jobs "Frontend Engineer" Next.js remote Europe
 ```
 
-### Priority 4: Broader Technical / Consulting
+### Priority 4: Broader technical / startup
 
 Wider net for general technical roles.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_KEY_SKILL] developer
-technical consultant
+TypeScript developer
+Technical Lead
+Solutions Engineer
+Startup engineer
+Teknisk lead
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:jobindex.dk TypeScript udvikler Aarhus OR remote
+site:linkedin.com/jobs "TypeScript developer" remote Europe
+site:jobindex.dk "teknisk lead" OR "Technical Lead"
+site:linkedin.com/jobs "Solutions Engineer" SaaS remote
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+When evaluating results, verify the job location matches remote-from-Denmark preferences:
+- Ideal: Remote (EU / global / Americas) with work-from-Denmark allowed
+- Acceptable: Hybrid Aarhus / Denmark; remote with rare onsite
+- Borderline: EU hub onsite a few days/month with travel covered
+- Too far: Onsite-only relocation required with no remote option
 
 ## Language Filter
 

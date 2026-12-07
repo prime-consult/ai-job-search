@@ -34,7 +34,7 @@ A role that fails this gate is not scored and not drafted. Everything below appl
 
 Some permits limit *hours* or *start date* (a student visa with a term-time cap, a permit that begins on graduation). Check those here, separately from the eligibility question above: they fail for different reasons and need different answers. `/setup` Step 3.4 writes the limits into the line below, replacing its value rather than adding another block, and `/reset profile` restores the placeholder. Each limit names its country, like the Work authorization entries, and applies only to postings in that country, for example `United Kingdom: 20 hours/week in term time until 2027-06`. While the line holds the placeholder, or no limit names the posting's country, skip this check. An `until` date is when that limit ends, not a permit expiry: the limit applies to work before that date and not after it. Permit expiry belongs in the Work authorization entry. Otherwise, before scoring, compare the posting's hours and start date against each limit still in force on the role's start date. A clash fails this gate the same way an eligibility failure does: do not score or draft the role, and report it to the user quoting the conflicting hours or start date from both the posting and the limit.
 
-- **Permit limits:** [YOUR_PERMIT_TIMING_LIMITS]
+- **Permit limits:** none
 
 ## Language Gate — run before scoring
 
@@ -66,9 +66,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** TypeScript, JavaScript, Next.js, React, Node.js, PostgreSQL, Go, Python, Docker, API/system design, full-stack product delivery, real-time services, multi-agent systems
+**Moderate match areas:** PHP, Swift, Flutter, Redis, Prisma, BullMQ, Firebase, MongoDB, MySQL/MSSQL, Podman, WireGuard, Chrome extensions, Stripe billing
+**Weak match areas:** Formal ML research / deep learning training from scratch, Java/Kotlin enterprise stacks, Kubernetes at scale (Docker/Podman ops yes; large K8s fleets unproven), regulated banking compliance roles
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -80,9 +80,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Full-stack product engineering, founding/lead developer ownership, B2B SaaS dashboards, real-time market-data backends, event ticketing platforms, multi-agent / autonomous product systems
+**Moderate:** Mobile (Flutter), DevOps hardening, technical support coaching, blockchain/NFT real-time indexing, Chrome extension automation
+**Entry-level:** Pure research scientist roles, people-manager-only tracks without IC shipping
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -97,10 +97,12 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
+- Remote (EU / Americas / global) while based in Aarhus: PASS
+- Hybrid Aarhus / Denmark with reasonable commute: PASS
+- Remote-friendly with occasional travel: PASS
+- Onsite-only requiring relocation with no remote option: FAIL (deal-breaker)
 - Frequent international travel: FLAG (discuss with user)
+- US/non-EU role requiring local work authorization / relocation sponsorship: FLAG — candidate prefers remote from Denmark; requires sponsorship if relocating
 
 ### 5. Career Alignment & Motivation (0-100)
 Does this role advance career goals and contain tasks that energize?
@@ -113,19 +115,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Full-time product engineering role with real ownership (full-stack, frontend, backend, or AI/agent engineer)
+- Grow as a high-ownership IC / founding engineer on systems that ship to users
+- Prefer product SaaS, fintech/market data, or AI/agent platforms over pure agency or support work
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: 0-to-1 product shipping, multi-agent systems, real-time backends, architecture ownership, production debugging
+- Tasks that drain: Pure L1/L2 support queues, maintenance-only with no product runway, heavy bureaucracy without delivery
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Minimum $4,000 USD/month (or local equivalent)
+- **Flexibility**: Remote-from-Denmark preferred; open to remote EU / Americas / global
+- **Professional development**: Depth in system design, AI/agents, and product leadership while staying hands-on
 
 ### 6. Salary Benchmark (Optional)
 

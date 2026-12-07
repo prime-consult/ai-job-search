@@ -1,10 +1,10 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for William Hein
 
 <!-- SETUP: This file is populated by running /setup -->
 <!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for William Hein, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -16,21 +16,22 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** William Hein
+- **Location:** Aarhus, Denmark (remote EU / Americas / global; prefers remote from Denmark)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
+  | Danish | Native or bilingual |
+  | English | Full professional |
   <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
   working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
   undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
   lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
   04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **CV language:** English <!-- English unless your market expects otherwise; /setup asks -->
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Actively searching for full-time (founder/lead developer at Heitech.dk since May 2021)
+- **LinkedIn headline:** "Founder & Lead Developer | Full-Stack · Backend · AI Agents | TypeScript · Go · Python"
 
 ### Work authorization
 <!-- One entry per country you apply in, always naming the country, entries separated by "; ".
@@ -38,62 +39,76 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
 for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
 Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** Denmark: citizen, no sponsorship needed; European Union: Danish citizen, free movement / no sponsorship needed; United States: prefers remote from Denmark; requires sponsorship if relocating; Other countries: prefers remote from Denmark; requires sponsorship if relocating
 
 ### Education
 <!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Higher Technical Examination (HTX), Communication/IT A and Programming B** (completed July 2024) - Tekniske Gymnasium, Vejle
+  - Topics: programming, communication/IT; depth primarily from multi-year self-directed product work alongside coursework
 
 ### Professional Experience
 <!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Founder and Lead Developer** (May 2021 - Present) - **Heitech.dk** (Aarhus)
+  - Shipped Murph / LockedInSales (B2B sales-intelligence dashboard: Next.js, PostgreSQL) with ICP-targeted commenting and reply-intent detection
+  - Architected sentient-evolve multi-agent engine (3-stage loop: review, code improvements, compile repair in Docker)
+  - Built iq-data-server in Go for live WebSocket feeds across 7+ exchanges; cleared race conditions, HOL blocking, unbounded growth, unsafe upserts
+  - Extended MusicFix (Flutter iOS/Android) and launched Next.js web client (300+ files) with Firebase, Cloud Functions, Stripe
+  - Engineered BullMQ event-ingestion for Ticketmaster and vendors; powers public catalog and Prisma ticketing (Orpheus)
+  - Released rolly-extension Chrome add-on with human-emulation for automated order execution under bot detection
+- **Technical Supporter** (May 2022 - September 2023) - **TrueEnergy** (Remote Denmark / Aarhus)
+  - Reproduced EV charging app defects and drove confirmed bugs to shipped fixes over 17 months
+  - Coached junior staff; shortened time to first response on inquiries
+- **Remote Developer** (April 2022 - July 2023) - **XSpectar** (Aarhus)
+  - Built xspectar-nft-daemon (WebSocket on XRP Ledger) for real-time NFT activity
+  - Matched live transactions to ownership and updated Discord + internal DB roles on transfer confirm
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** TypeScript, JavaScript, Next.js, React, Node.js, PostgreSQL, Go, Python, system design, API design, Docker
+- **Secondary:** PHP, Swift, Flutter, Redis, Prisma, BullMQ, MongoDB, MySQL, MSSQL, Firebase, Podman, WireGuard, test automation
+- **Domain:** Algorithmic trading / market data, B2B sales intelligence, event ticketing, multi-agent / autonomous systems
+- **Software:** Docker, Portainer, Podman, WireGuard, Stripe, Firebase/Firestore, Chrome extensions, Telegram bots
 
 ### Certifications
 <!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- None listed on CV
 
 ### Publications
 <!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None listed on CV
 
 ### Awards
 <!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- Competed in Cybermesterskaberne (national cyber championships)
+- Solved 11-stage Odoo full-stack hiring challenge (DOM, API exploitation, algorithms) in under 1 hour
 
 ### Behavioral Profile
 <!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Builder-owner** - Ships end-to-end from first commit through containerized production
+- **High autonomy** - Comfortable owning architecture, security hardening, and release cadence alone or as lead
+- **Strengths:** Product ownership, multi-stack delivery, debugging hard production issues, agent/automation systems
+- **Growth areas:** Large corporate process overhead; pure ticket-queue support without shipping ownership
+- **Thrives in:** High-ownership product teams, remote-friendly engineering, startups / small squads shipping real users
 
 ### What Excites You
 <!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Shipping production software end-to-end (web, agents, real-time data)
+- Multi-agent / AI systems and autonomous product workflows
+- Owning architecture and releases, not only feature tickets
 
 ### Target Sectors
 <!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Product SaaS / B2B tooling: sales intelligence, ops platforms, developer tools
+- Fintech / trading / market-data platforms
+- AI / agent platforms and automation startups
+- Event / consumer product companies with serious engineering needs
 
 ### Deal-breakers
 <!-- Hard constraints on job search. Language requirements are handled separately and
 automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Below $4,000 USD/month (or local equivalent)
+- Pure non-engineering / pure support roles with no product shipping ownership
+- Onsite-only roles that require relocation with no remote option (remote-from-Denmark preferred)
+- Employers that refuse sponsorship when the role requires US/non-EU relocation (remote-abroad OK without sponsorship)
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
