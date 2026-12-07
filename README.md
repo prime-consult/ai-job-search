@@ -82,7 +82,7 @@ The framework encodes career guidance best practices, including structured evalu
 |---|---|
 | **[Claude Code](https://claude.com/claude-code)** | The CLI. No free tier: a Claude Pro/Max/Team subscription or Anthropic API credits (pay-per-token, usually cheaper for occasional use). |
 | **Python 3.10+** | For the tools in `tools/`. |
-| **[Bun](https://bun.sh)** | Runs the job portal CLI tools you copy in from community-portals. |
+| **[Bun](https://bun.sh)** | Runs the job portal CLI tools you copy in from community-portals, and the optional browser MVP in [`web/`](web/). |
 | **LaTeX** | A minimal install with `lualatex` and `xelatex`: [TinyTeX](https://yihui.org/tinytex/) on macOS/Linux or [Basic MiKTeX](https://miktex.org/) on Windows, plus the packages in [SETUP.md](SETUP.md#latex-for-compiling-cvs-and-cover-letters). A full TeX Live, MacTeX or MiKTeX also works. |
 | **pypdf** *(optional)* | `pip install pypdf` for `/apply`'s ATS parseability check. |
 
@@ -94,6 +94,19 @@ The framework encodes career guidance best practices, including structured evalu
 - **PDF text extraction.** `pypdf` is BSD-licensed and needs no Poppler. Poppler `pdftotext` remains a fallback (macOS: `brew install poppler`, Debian/Ubuntu: `apt install poppler-utils`, Windows: `choco install poppler`). If both are missing, the check degrades to a visual keyword review.
 
 </details>
+
+### Browser MVP (optional)
+
+A Next.js UI lives in [`web/`](web/) (issue #1): Setup, Scrape, Rank, Apply, Tracker, Report against the same workspace tools.
+
+```bash
+cd web
+cp .env.example .env.local
+bun install
+bun dev
+```
+
+See [`web/README.md`](web/README.md) for env vars and the MVP vs deferred matrix.
 
 ### 1. Fork and clone
 
