@@ -22,12 +22,14 @@ From repo root (or `web/`):
 ```bash
 cd web
 cp .env.example .env.local
-# set APP_PASSWORD, optional ANTHROPIC_API_KEY
+# set APP_PASSWORD; set ANTHROPIC_API_KEY here or in the /settings UI after login
 bun install
 bun dev
 ```
 
 Open http://localhost:3000 — default password is `changeme` unless you change `APP_PASSWORD`.
+
+LLM flows need an Anthropic API key: paste it under **Settings** (or set `ANTHROPIC_API_KEY` in `.env.local`).
 
 `WORKSPACE_ROOT` defaults to the parent of `web/` (the git repo root).
 

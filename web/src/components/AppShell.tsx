@@ -10,6 +10,7 @@ const links = [
   { href: "/apply", label: "Apply" },
   { href: "/tracker", label: "Tracker" },
   { href: "/report", label: "Report" },
+  { href: "/settings", label: "Settings" },
 ];
 
 export function AppShell({ children }: { children: React.ReactNode }) {

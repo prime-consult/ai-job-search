@@ -23,8 +23,17 @@ export function sessionSecret(): string {
 }
 
 export function anthropicApiKey(): string | null {
-  const key = process.env.ANTHROPIC_API_KEY?.trim();
-  return key || null;
+  const fromEnv = process.env.ANTHROPIC_API_KEY?.trim();
+  if (fromEnv) return fromEnv;
+  // Lazy import avoids circular init with secrets → webDataDir
+  try {
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const { readSecrets } = require("./secrets") as typeof import("./secrets");
+    const fromFile = readSecrets().anthropicApiKey?.trim();
+    return fromFile || null;
+  } catch {
+    return null;
+  }
 }
 
 export function pythonBin(): string {

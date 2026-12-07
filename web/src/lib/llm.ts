@@ -9,7 +9,9 @@ export async function callClaude(opts: {
 }): Promise<string> {
   const key = anthropicApiKey();
   if (!key) {
-    throw new Error("ANTHROPIC_API_KEY is not set");
+    throw new Error(
+      "ANTHROPIC_API_KEY is not set — open /settings and paste a key from https://console.anthropic.com/settings/keys",
+    );
   }
   const res = await fetch("https://api.anthropic.com/v1/messages", {
     method: "POST",
