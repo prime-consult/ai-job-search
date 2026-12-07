@@ -1,0 +1,9 @@
+# Fork-local .gitignore negation allowlist for prime-consult/ai-job-search.
+# Extends tools/security_guards.py ALLOWED_IGNORE_NEGATIONS without editing
+# that file (avoids upstream merge conflicts).
+
+!web/bun.lock
+!web/docs/screenshots/web-home.png
+!web/docs/screenshots/web-login.png
+!web/docs/screenshots/web-settings.png
+!web/docs/screenshots/web-apply.png
