@@ -99,6 +99,10 @@ The framework encodes career guidance best practices, including structured evalu
 
 A Next.js UI lives in [`web/`](web/) (issue #1): Setup, Scrape, Rank, Apply, Tracker, Report against the same workspace tools.
 
+<p align="center">
+  <img src="web/docs/screenshots/web-home.png" alt="AI Job Search web home" width="100%">
+</p>
+
 ```bash
 cd web
 cp .env.example .env.local
@@ -106,7 +110,7 @@ bun install
 bun dev
 ```
 
-See [`web/README.md`](web/README.md) for env vars and the MVP vs deferred matrix.
+See [`web/README.md`](web/README.md) for screenshots, env vars, and the MVP vs deferred matrix.
 
 ### 1. Fork and clone
 
